@@ -1,4 +1,4 @@
-# deTakeOut — Tri d'un export Google Takeout
+# ReTakeOut — Tri d'un export Google Takeout
 
 Outil **local** (100 % sur votre machine, aucune donnée envoyée) qui classe
 les photos et vidéos d'un export Google Takeout dans une arborescence
