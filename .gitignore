@@ -1,0 +1,44 @@
+# ============================================================
+# deTakeOut — données personnelles : jamais de photos ni
+# d'exports Takeout dans le dépôt
+# ============================================================
+
+# Dossiers de travail (source Takeout, sorties, quarantaines, tests)
+in/
+IN/
+out/
+OUT/
+PhotosTriees/
+testihm/
+_doublons/
+_takeout*/
+
+# Médias et métadonnées Takeout (sécurité : aucun binaire/photo)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.heif
+*.gif
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.3gp
+*.supplemental-metadata.json
+
+# Artefacts d'exécution
+manifeste*.json
+rapport*.csv
+*.tmp
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
